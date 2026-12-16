@@ -3,7 +3,10 @@ using UnityEngine;
 public class PauseManager: MonoBehaviour
 {
     public GameObject pauseMenu;
-    public GameObject testMenu1;
+    public GameObject Suspect1;
+    public GameObject Suspect2;
+    public GameObject Suspect3;
+    public GameObject Suspect4;
     public GameObject evidenceCheck;
     
     [SerializeField] private bool escape = true;
@@ -13,7 +16,10 @@ public class PauseManager: MonoBehaviour
     {
         Time.timeScale = 1;
         pauseMenu.SetActive(false);
-        testMenu1.SetActive(false);
+        Suspect1.SetActive(false);
+        Suspect2.SetActive(false);
+        Suspect3.SetActive(false);
+        Suspect4.SetActive(false);
         evidenceCheck.SetActive(false);
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
@@ -47,20 +53,46 @@ public class PauseManager: MonoBehaviour
         Cursor.visible = false;
     }
 
-    public void TestMenu1()
+    public void Sus1()
     {
         Debug.Log("worked");
         pauseMenu.SetActive(false);
-        testMenu1.SetActive(true);
+        Suspect1.SetActive(true);
         evidenceCheck.SetActive(false);
         escape = false;
-
+    }
+        public void Sus2()
+    {
+        Debug.Log("worked");
+        pauseMenu.SetActive(false);
+        Suspect2.SetActive(true);
+        evidenceCheck.SetActive(false);
+        escape = false;
+    }
+        public void Sus3()
+    {
+        Debug.Log("worked");
+        pauseMenu.SetActive(false);
+        Suspect3.SetActive(true);
+        evidenceCheck.SetActive(false);
+        escape = false;
+    }
+        public void Sus4()
+    {
+        Debug.Log("worked");
+        pauseMenu.SetActive(false);
+        Suspect4.SetActive(true);
+        evidenceCheck.SetActive(false);
+        escape = false;
     }
     
     public void NoEvidence()
     {
         escape = true;
-        testMenu1.SetActive(false);
+        Suspect1.SetActive(false);
+        Suspect2.SetActive(false);
+        Suspect3.SetActive(false);
+        Suspect4.SetActive(false);
         pauseMenu.SetActive(true);
         evidenceCheck.SetActive(true);
     }
@@ -68,7 +100,10 @@ public class PauseManager: MonoBehaviour
     public void PauseReturn()
     {
         escape = true;
-        testMenu1.SetActive(false);
+        Suspect1.SetActive(false);
+        Suspect2.SetActive(false);
+        Suspect3.SetActive(false);
+        Suspect4.SetActive(false);
         pauseMenu.SetActive(true);
     }
 }
