@@ -12,13 +12,12 @@ public class GameManager : MonoBehaviour
     // UI Elements
     public Image blackScreenImage;
     public GameObject winScreen;
-    public TMP_Text countText;
 
     PauseManager pM;
     
     // Counts
     private int collectibleCount;
-    public int winCount = 10;
+    public int winCount = 12;
 
     // Game Elements
     public List<Collectible> collectibles;
@@ -28,8 +27,6 @@ public class GameManager : MonoBehaviour
     {
         // Reset the UI for the start of the game
         blackScreenImage.color = Color.clear;
-        countText.text = "Evidence: 0";
-
         pM = GetComponent<PauseManager>();
     }
 
@@ -65,7 +62,7 @@ public class GameManager : MonoBehaviour
         Debug.Log("Add to the Collectible Count!");
 
         collectibleCount++; // ++ adds one to the current value of an int variable
-        countText.text = "Evidence: " + collectibleCount.ToString();
+
         Debug.Log($"New Collectible Count is {collectibleCount}");
     }
 
