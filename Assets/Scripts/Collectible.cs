@@ -6,6 +6,9 @@ public class Collectible : MonoBehaviour
      public Transform player;
      public KeyCode interactKey = KeyCode.E;
      public float interactionDistance = 3f;
+
+     public GameManager gm;
+     public int EvidenceNum;
  
      public bool isCollected = false;
  
@@ -25,6 +28,7 @@ public class Collectible : MonoBehaviour
              if (distance <= interactionDistance &&
                  Input.GetKeyDown(interactKey))
              {
+                 gm.EvidenceCheck(EvidenceNum);
                  ItemCollect();
              }
          }
