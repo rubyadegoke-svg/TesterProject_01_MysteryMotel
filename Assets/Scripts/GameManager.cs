@@ -19,6 +19,15 @@ public class GameManager : MonoBehaviour
     private int collectibleCount;
     public int winCount = 12;
 
+    public bool evidence1 = false;
+    public bool evidence2 = false;
+    public bool evidence3 = false;
+    public bool evidence4 = false;
+    public bool evidence5 = false;
+    public bool evidence6 = false;
+    public bool evidence7 = false;
+    public bool evidence8 = false;
+
     // Game Elements
     public List<Collectible> collectibles;
 
@@ -97,6 +106,42 @@ public class GameManager : MonoBehaviour
         {
             pM.NoEvidence();
             Debug.Log("check");
+        }
+    }
+
+    public void EvidenceCheck(int e)
+    {
+        if (e == 1)
+        {
+            evidence1 = true;
+        }
+        if (e == 2)
+        {
+            evidence2 = true;
+        }
+        if (e == 3)
+        {
+            evidence3 = true;
+        }
+        if (e == 4)
+        {
+            evidence4 = true;
+        }
+        if (e == 5)
+        {
+            evidence5 = true;
+        }
+        if (e == 6)
+        {
+            evidence6 = true;
+        }
+        if (e == 7)
+        {
+            evidence7 = true;
+        }
+        if (e == 8)
+        {
+            evidence8 = true;
         }
     }
 

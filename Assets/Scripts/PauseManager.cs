@@ -7,9 +7,23 @@ public class PauseManager: MonoBehaviour
     public GameObject Suspect2;
     public GameObject Suspect3;
     public GameObject Suspect4;
+    public GameObject evButton1;
+    public GameObject evButton2;
+    public GameObject evButton3;
+    public GameObject evButton4;
+    public GameObject evButton5;
+    public GameObject evButton6;
+    public GameObject evButton7;
+    public GameObject evButton8;
     public GameObject evidenceCheck;
+    public GameObject evidenceMenu;
+    public GameObject suspectMenu;
     
+    public GameManager gM;
+
     [SerializeField] private bool escape = true;
+
+
 
     // Start is called before the first frame update
     void Start()
@@ -42,6 +56,50 @@ public class PauseManager: MonoBehaviour
         Time.timeScale = 0;
         pauseMenu.SetActive(true);
     }
+    public void SuspectMenu()
+    {
+        pauseMenu.SetActive(false);
+        suspectMenu.SetActive(true);
+        escape = false;
+    }
+    public void EvidenceMenu()
+    {
+        pauseMenu.SetActive(false);
+        evidenceMenu.SetActive(true);
+        escape = false;
+        if (gM.evidence1)
+        {
+            evButton1.SetActive(true);
+        }
+        if (gM.evidence2)
+        {
+            evButton2.SetActive(true);
+        }
+        if (gM.evidence3)
+        {
+            evButton3.SetActive(true);
+        }
+        if (gM.evidence4)
+        {
+            evButton4.SetActive(true);
+        }
+        if (gM.evidence5)
+        {
+            evButton5.SetActive(true);
+        }
+        if (gM.evidence6)
+        {
+            evButton6.SetActive(true);
+        }
+        if (gM.evidence7)
+        {
+            evButton7.SetActive(true);
+        }
+        if (gM.evidence8)
+        {
+            evButton8.SetActive(true);
+        }
+    }
 
     public void ResumeGame()
     {
@@ -56,34 +114,30 @@ public class PauseManager: MonoBehaviour
     public void Sus1()
     {
         Debug.Log("worked");
-        pauseMenu.SetActive(false);
+        suspectMenu.SetActive(false);
         Suspect1.SetActive(true);
         evidenceCheck.SetActive(false);
-        escape = false;
     }
         public void Sus2()
     {
         Debug.Log("worked");
-        pauseMenu.SetActive(false);
+        suspectMenu.SetActive(false);
         Suspect2.SetActive(true);
         evidenceCheck.SetActive(false);
-        escape = false;
     }
         public void Sus3()
     {
         Debug.Log("worked");
-        pauseMenu.SetActive(false);
+        suspectMenu.SetActive(false);
         Suspect3.SetActive(true);
         evidenceCheck.SetActive(false);
-        escape = false;
     }
         public void Sus4()
     {
         Debug.Log("worked");
-        pauseMenu.SetActive(false);
+        suspectMenu.SetActive(false);
         Suspect4.SetActive(true);
         evidenceCheck.SetActive(false);
-        escape = false;
     }
     
     public void NoEvidence()
@@ -100,10 +154,20 @@ public class PauseManager: MonoBehaviour
     public void PauseReturn()
     {
         escape = true;
+        suspectMenu.SetActive(false);
         Suspect1.SetActive(false);
         Suspect2.SetActive(false);
         Suspect3.SetActive(false);
         Suspect4.SetActive(false);
+        evidenceMenu.SetActive(false);
+        evButton1.SetActive(false);
+        evButton2.SetActive(false);
+        evButton3.SetActive(false);
+        evButton4.SetActive(false);
+        evButton5.SetActive(false);
+        evButton6.SetActive(false);
+        evButton7.SetActive(false);
+        evButton8.SetActive(false);
         pauseMenu.SetActive(true);
     }
 }
