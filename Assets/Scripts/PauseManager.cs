@@ -56,16 +56,29 @@ public class PauseManager: MonoBehaviour
         Time.timeScale = 0;
         pauseMenu.SetActive(true);
     }
+
+    public void ResumeGame()
+    {
+        Debug.Log("Resume Game");
+        pauseMenu.SetActive(false);
+        evidenceCheck.SetActive(false);
+        Time.timeScale = 1;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+    }
+    
     public void SuspectMenu()
     {
         pauseMenu.SetActive(false);
         suspectMenu.SetActive(true);
+        evidenceCheck.SetActive(false);
         escape = false;
     }
     public void EvidenceMenu()
     {
         pauseMenu.SetActive(false);
         evidenceMenu.SetActive(true);
+        evidenceCheck.SetActive(false);
         escape = false;
         if (gM.evidence1)
         {
@@ -101,43 +114,29 @@ public class PauseManager: MonoBehaviour
         }
     }
 
-    public void ResumeGame()
-    {
-        Debug.Log("Resume Game");
-        pauseMenu.SetActive(false);
-        evidenceCheck.SetActive(false);
-        Time.timeScale = 1;
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-    }
-
     public void Sus1()
     {
         Debug.Log("worked");
         suspectMenu.SetActive(false);
         Suspect1.SetActive(true);
-        evidenceCheck.SetActive(false);
     }
         public void Sus2()
     {
         Debug.Log("worked");
         suspectMenu.SetActive(false);
         Suspect2.SetActive(true);
-        evidenceCheck.SetActive(false);
     }
         public void Sus3()
     {
         Debug.Log("worked");
         suspectMenu.SetActive(false);
         Suspect3.SetActive(true);
-        evidenceCheck.SetActive(false);
     }
         public void Sus4()
     {
         Debug.Log("worked");
         suspectMenu.SetActive(false);
         Suspect4.SetActive(true);
-        evidenceCheck.SetActive(false);
     }
     
     public void NoEvidence()
