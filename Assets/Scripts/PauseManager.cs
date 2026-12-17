@@ -154,10 +154,6 @@ public class PauseManager: MonoBehaviour
     {
         escape = true;
         suspectMenu.SetActive(false);
-        Suspect1.SetActive(false);
-        Suspect2.SetActive(false);
-        Suspect3.SetActive(false);
-        Suspect4.SetActive(false);
         evidenceMenu.SetActive(false);
         evButton1.SetActive(false);
         evButton2.SetActive(false);
@@ -168,5 +164,14 @@ public class PauseManager: MonoBehaviour
         evButton7.SetActive(false);
         evButton8.SetActive(false);
         pauseMenu.SetActive(true);
+    }
+
+    public void SuspectReturn()
+    {
+        suspectMenu.SetActive(true);
+        Suspect1.SetActive(false);
+        Suspect2.SetActive(false);
+        Suspect3.SetActive(false);
+        Suspect4.SetActive(false);
     }
 }

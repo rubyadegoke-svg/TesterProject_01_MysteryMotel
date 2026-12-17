@@ -17,7 +17,7 @@ public class GameManager : MonoBehaviour
     
     // Counts
     private int collectibleCount;
-    public int winCount = 12;
+    public int winCount = 8;
 
     public bool evidence1 = false;
     public bool evidence2 = false;
@@ -98,7 +98,7 @@ public class GameManager : MonoBehaviour
 
     public void Lose()
     {
-        if (collectibleCount == winCount)
+        if (collectibleCount >= winCount)
         {
             SceneManager.LoadScene("Lose");
         }
