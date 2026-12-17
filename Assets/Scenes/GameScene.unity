@@ -179,6 +179,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33c57ebed91c4554182ff736906602c0, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 58fa40d5b75191a4eb2346eccb1330ba, type: 2}
     - target: {fileID: 919132149155446097, guid: 33c57ebed91c4554182ff736906602c0, type: 3}
       propertyPath: m_Name
       value: Entry_Door
@@ -881,6 +885,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0e782b28c15bfc84cbf338b1e03e86eb, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: cc834b73716a3b44b9a4fddcac4fc021, type: 2}
     - target: {fileID: 919132149155446097, guid: 0e782b28c15bfc84cbf338b1e03e86eb, type: 3}
       propertyPath: m_Name
       value: Ceiling_Lights
@@ -2088,6 +2096,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0e782b28c15bfc84cbf338b1e03e86eb, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: cc834b73716a3b44b9a4fddcac4fc021, type: 2}
     - target: {fileID: 919132149155446097, guid: 0e782b28c15bfc84cbf338b1e03e86eb, type: 3}
       propertyPath: m_Name
       value: Ceiling_Lights (1)
@@ -2579,6 +2591,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c5f7ad50fe8bb52459d50bf8e3213330, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 33b4a520bd229d141908f6f1b45e960a, type: 2}
     - target: {fileID: 919132149155446097, guid: c5f7ad50fe8bb52459d50bf8e3213330, type: 3}
       propertyPath: m_Name
       value: Middle_Wall
@@ -2647,6 +2663,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 1a9943cf9da0f3849ae9af5590871615, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a59718e960afd904fb74257a37e186b9, type: 2}
     - target: {fileID: 919132149155446097, guid: 1a9943cf9da0f3849ae9af5590871615, type: 3}
       propertyPath: m_Name
       value: Shower_Wall
@@ -3208,6 +3228,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: bafb587e68e0edb4987385c21ee3997a, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5.904771
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: bafb587e68e0edb4987385c21ee3997a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.2
       objectReference: {fileID: 0}
@@ -3217,7 +3241,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bafb587e68e0edb4987385c21ee3997a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 17.16
+      value: 17.298
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bafb587e68e0edb4987385c21ee3997a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3247,6 +3271,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: bafb587e68e0edb4987385c21ee3997a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 100015372378f764d9d3bb0927f5f524, type: 2}
     - target: {fileID: 919132149155446097, guid: bafb587e68e0edb4987385c21ee3997a, type: 3}
       propertyPath: m_Name
       value: Outer_Walls
@@ -3653,6 +3681,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 53c5128ebcc3a254cbc8abf1fe08da00, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9372f6faad9a461428e5bdabb200ff9f, type: 2}
     - target: {fileID: 919132149155446097, guid: 53c5128ebcc3a254cbc8abf1fe08da00, type: 3}
       propertyPath: m_Name
       value: Fridge
@@ -4055,6 +4087,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 1ca668bb113d27c4c8d9a375ef2046c9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b143fe57bbaf17b45b73da83c2becd69, type: 2}
     - target: {fileID: 919132149155446097, guid: 1ca668bb113d27c4c8d9a375ef2046c9, type: 3}
       propertyPath: m_Name
       value: Knife
@@ -4851,6 +4887,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: f0d37cee9f94f8f4fa7e09be035e845a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e41f7b1122345bf4d964643203f57679, type: 2}
     - target: {fileID: 919132149155446097, guid: f0d37cee9f94f8f4fa7e09be035e845a, type: 3}
       propertyPath: m_Name
       value: Shower_Drain
@@ -5293,6 +5333,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: b88fadbd6dae5a5459a3bf2d8f8667c4, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 867e47affd2d16742b5b53c6873c42a1, type: 2}
     - target: {fileID: 919132149155446097, guid: b88fadbd6dae5a5459a3bf2d8f8667c4, type: 3}
       propertyPath: m_Name
       value: Shower_Tile
@@ -5350,6 +5394,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 688f01de20ddaea429c2a9d004b6b3c9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e46bfd7ab1e13c4ba71cf72ea7085be, type: 2}
     - target: {fileID: 919132149155446097, guid: 688f01de20ddaea429c2a9d004b6b3c9, type: 3}
       propertyPath: m_Name
       value: Floor_&_Bootprints
@@ -5410,6 +5458,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: a70b70b3d394d5948b85dcf4b8113e4a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8aefca138e1f0574e9ccc7b4b8ab5205, type: 2}
     - target: {fileID: 919132149155446097, guid: a70b70b3d394d5948b85dcf4b8113e4a, type: 3}
       propertyPath: m_Name
       value: Ceilng
@@ -5480,6 +5532,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 3d37623f0879a1b41baae739355f1818, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 6ce356862c6160f4da91ef3dcdea8879, type: 2}
     - target: {fileID: 919132149155446097, guid: 3d37623f0879a1b41baae739355f1818, type: 3}
       propertyPath: m_Name
       value: Bathroom_&_Kitchen_Wall
@@ -5540,6 +5596,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0e782b28c15bfc84cbf338b1e03e86eb, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: cc834b73716a3b44b9a4fddcac4fc021, type: 2}
     - target: {fileID: 919132149155446097, guid: 0e782b28c15bfc84cbf338b1e03e86eb, type: 3}
       propertyPath: m_Name
       value: Ceiling_Lights (2)
@@ -8561,6 +8621,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -74.979
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: a269f11b6f5ef7f44a0a57a9984ca34b, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: bce607c7a13a714458c503c70b67f8eb, type: 2}
     - target: {fileID: 919132149155446097, guid: a269f11b6f5ef7f44a0a57a9984ca34b, type: 3}
       propertyPath: m_Name
       value: Shower_Glass_Door
@@ -8965,6 +9029,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d424544347c95154a8f2df970bbc8901, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c4cbd0c73b8538344b815fe1c2e9eeb1, type: 2}
     - target: {fileID: 919132149155446097, guid: d424544347c95154a8f2df970bbc8901, type: 3}
       propertyPath: m_Name
       value: Shower_Head
@@ -9942,6 +10010,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: f78b0915f33d16d43af77b8788711590, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 617e8b7bbc2b2ea4d856331cee86f935, type: 2}
     - target: {fileID: 919132149155446097, guid: f78b0915f33d16d43af77b8788711590, type: 3}
       propertyPath: m_Name
       value: Toilet
@@ -10696,6 +10768,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 9fa77855e92c9cf498290a0bfd440386, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 734c677c6f334b846b33607c26fdf045, type: 2}
     - target: {fileID: 919132149155446097, guid: 9fa77855e92c9cf498290a0bfd440386, type: 3}
       propertyPath: m_Name
       value: Shower_Handle
@@ -10756,6 +10832,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2f63b41baac085943adf631405705628, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 747ddc05060d90440ad04f9bd739f81e, type: 2}
     - target: {fileID: 919132149155446097, guid: 2f63b41baac085943adf631405705628, type: 3}
       propertyPath: m_Name
       value: Money
